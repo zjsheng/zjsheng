@@ -28,15 +28,36 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
 
 我在智能手表 ODM 行业做了多年软件开发，参与按客户需求定制手表，工作覆盖手表端 Android 源码、手机配套 APP 和服务器端。
 
-- **Watch software · 手表端**  
-  I worked through the full Android firmware development cycle, from initial source changes and hardware integration to on-device debugging, successive iterations, and final firmware builds. My work included Android framework, Settings, and Launcher customization, integration of display, touch, camera, and sensor drivers, and follow-up on Android modem NV issues. I integrated eSIM services from Redtea Mobile and Thales and supported T-Mobile carrier certification, Bluetooth qualification (BQB), and NCC certification.  
-  我从前期 Android 源码修改做起，全程跟进硬件适配、真机调试和多轮迭代，直至产出固件。工作包括定制 Android Framework、Settings 和 Launcher，接入屏幕、触控、摄像头和传感器驱动，以及跟进处理 Android Modem NV 问题。我也接入过 Redtea Mobile 和 Thales 的 eSIM 服务，并参与 T-Mobile 运营商认证、蓝牙 BQB 认证和 NCC 认证。
-- **Companion app · APP 端**  
-  Developed features in the companion app and worked through integration issues between the phone, the watch, and the backend.  
-  开发手机配套 APP 功能，处理手机、手表和后台之间的联调问题。
-- **Server-side software · 服务器端**  
-  Worked on backend services and APIs used by the watch and companion app, including integration with third-party services.  
-  开发和维护手表及配套 APP 使用的后台服务和接口，并接入第三方服务。
+### Watch firmware · 手表端固件
+
+I worked across the full Android smartwatch firmware cycle, from initial source changes and hardware integration through on-device debugging and multiple iterations that produced new firmware builds.
+
+我从修改 Android 系统源码做起，全程跟进硬件适配和真机调试，经过多轮修改、构建与验证，最终产出固件。
+
+- **System customization · 系统定制**  
+  Modified the Android framework, Settings, and Launcher to adapt system features and interactions to the watch.  
+  修改 Android Framework、Settings 和 Launcher，按手表的产品需求调整系统功能和交互。
+- **Driver integration · 驱动适配**  
+  Integrated ST7789 and 9851 display drivers, touch panels from 仁奇 and 达明, the GC05A3 camera driver, the PAH8009 heart-rate and SpO₂ driver, and 7a22h support for step counting and wrist-raise detection.  
+  适配 ST7789 和 9851 屏幕驱动、仁奇和达明触控屏（TP）、GC05A3 摄像头驱动、PAH8009 心率与血氧驱动，以及 7a22h 的计步与抬手检测。
+- **Cellular connectivity · 蜂窝通信**  
+  Followed up on Android Modem NV issues and integrated eSIM services from Redtea Mobile and Thales.  
+  跟进处理 Android Modem NV 问题，接入 Redtea Mobile 和 Thales 的 eSIM 服务。
+- **Certification support · 认证协作**  
+  Supported T-Mobile carrier certification, Bluetooth qualification (BQB), and NCC certification.  
+  参与 T-Mobile 运营商认证、蓝牙 BQB 认证和 NCC 认证相关工作。
+
+### Companion app · APP 端
+
+Developed features in the companion app and worked through integration issues between the phone, the watch, and the backend.
+
+开发手机配套 APP 功能，处理手机、手表和后台之间的联调问题。
+
+### Server-side software · 服务器端
+
+Worked on backend services and APIs used by the watch and companion app, including integration with third-party services.
+
+开发和维护手表及配套 APP 使用的后台服务和接口，并接入第三方服务。
 
 ## Open-source contributions
 
