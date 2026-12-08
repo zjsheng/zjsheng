@@ -30,16 +30,16 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
 
 ### Watch firmware · 手表端固件
 
-I worked across the full Android smartwatch firmware cycle, from initial source changes and hardware integration through on-device debugging and multiple iterations that produced new firmware builds.
+I worked across the full Android smartwatch firmware cycle, from source changes and hardware adaptation through on-device debugging, iterative builds, and delivery of firmware and full OTA update packages. My packaging work included modem image signing and retaining the build artifacts needed for incremental updates.
 
-我从修改 Android 系统源码做起，全程跟进硬件适配和真机调试，经过多轮修改、构建与验证，最终产出固件。
+我从修改 Android 系统源码做起，全程跟进硬件适配、真机调试和多轮构建验证，最终产出固件和 OTA 整包。打包工作包括 Modem 镜像签名，以及留存生成差分升级包所需的构建产物。
 
 - **System customization · 系统定制**  
-  Modified the Android framework, Settings, and Launcher to adapt system features and interactions to the watch.  
-  修改 Android Framework、Settings 和 Launcher，按手表的产品需求调整系统功能和交互。
+  Modified the Android framework, Settings, and Launcher to adapt system features and interactions to the watch. Enabled and tested Public Warning System (PWS) features in Android’s CellBroadcastReceiver, including alert settings, audio, and full-screen alerts.  
+  修改 Android Framework、Settings 和 Launcher，按手表的产品需求调整系统功能和交互。启用并测试 Android CellBroadcastReceiver 的 PWS 公共预警功能，涉及预警设置、提示音和全屏告警。
 - **Driver integration · 驱动适配**  
-  Integrated ST7789 and 9851 display drivers, touch panels from 仁奇 and 达明, the GC05A3 camera driver, the PAH8009 heart-rate and SpO₂ driver, and 7a22h support for step counting and wrist-raise detection.  
-  适配 ST7789 和 9851 屏幕驱动、仁奇和达明触控屏（TP）、GC05A3 摄像头驱动、PAH8009 心率与血氧驱动，以及 7a22h 的计步与抬手检测。
+  Adapted the board support package (BSP) for hardware variants on UNISOC platforms, including U-Boot board settings, Linux kernel device trees, and storage configurations. Integrated ST7789 and 9851 display drivers, touch panels from 仁奇 and 达明, the GC05A3 camera driver, the PAH8009 heart-rate and SpO₂ driver, and 7a22h support for step counting and wrist-raise detection.  
+  在展讯平台做 BSP 和多硬件版本适配，涉及 U-Boot 板级配置、Linux 内核设备树（DTS）与存储配置。适配 ST7789 和 9851 屏幕驱动、仁奇和达明触控屏（TP）、GC05A3 摄像头驱动、PAH8009 心率与血氧驱动，以及 7a22h 的计步与抬手检测。
 - **Cellular connectivity · 蜂窝通信**  
   Followed up on Android Modem NV issues and integrated eSIM services from Redtea Mobile and Thales.  
   跟进处理 Android Modem NV 问题，接入 Redtea Mobile 和 Thales 的 eSIM 服务。
@@ -83,6 +83,9 @@ Worked on backend services and APIs used by the watch and companion app, includi
 - **DevOps · 部署与运维** · Linux (Ubuntu), Docker, Nginx, Cloudflare, GitHub Actions, GitHub Pages
 - **Android platform & firmware · Android 源码与固件**
   - **Platform customization · 系统定制** · Android Framework, Settings, Launcher
+  - **BSP & hardware variants · BSP 与多硬件适配** · UNISOC, U-Boot, Linux kernel device trees (DTS), storage configuration
+  - **Firmware packaging & OTA · 固件打包与 OTA** · Modem image signing, full OTA packages, build artifacts for incremental OTA
+  - **Public Warning System · PWS 公共预警** · Android CellBroadcastReceiver enablement and testing
   - **Display & touch · 显示与触控** · ST7789 and 9851 display drivers, touch panels (TP) from 仁奇 and 达明
   - **Sensors & camera · 传感器与摄像头** · PAH8009 driver for heart rate and blood oxygen (SpO₂), 7a22h step counting and wrist-raise detection, GC05A3 camera driver
   - **Cellular & eSIM · 蜂窝通信与 eSIM** · Android Modem NV troubleshooting and follow-up, Redtea Mobile and Thales eSIM integration
