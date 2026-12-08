@@ -96,4 +96,4 @@ Worked on backend services and APIs used by the watch and companion app, includi
 - **Embedded · 嵌入式** · C, ESP32, ESP-IDF, 小智 (xiaozhi-esp32)
 - **Third-party integrations · 第三方集成**
   - **Capabilities · 接入功能** · SMS APIs (短信), weather APIs (天气), video calling (视频通话)
-  - **Service APIs · 服务平台** · Google APIs, Microsoft APIs (including Microsoft Translator), Baidu APIs, Alibaba Cloud APIs
+  - **Service APIs · 服务平台** · Google APIs, Firebase Cloud Messaging (FCM), Microsoft APIs (including Microsoft Translator), Baidu APIs, Alibaba Cloud APIs
