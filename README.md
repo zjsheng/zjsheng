@@ -1,8 +1,8 @@
 # 玄谷 · Sheng Builds
 
-I build Android apps, prototype with ESP32, and make open-source tools. I like turning a bug I can reproduce into a small patch and a test.
+I’m Sheng, a software developer with years of experience in Android smartwatches. I also build open-source tools and ESP32 prototypes.
 
-我是玄谷，做 Android 应用、ESP32 原型和开源工具。
+我是玄谷，做了多年 Android 智能手表软件开发，也做开源工具和 ESP32 原型。
 
 ## Open-source projects
 
@@ -22,17 +22,21 @@ Find public pull requests across GitHub by username, filter the results, and exp
 
 [Try it online](https://zjsheng.github.io/pr-lantern/) · [Source code](https://github.com/zjsheng/pr-lantern)
 
-## Selected work (closed source) · 精选作品（闭源）
+## Android smartwatch engineering · Android 智能手表开发
 
-- **Battery monitoring system · 电池监测系统**  
-  Worked on the Android app, device management dashboard, and backend APIs for device binding and battery telemetry.  
-  参与 Android 应用、设备管理后台，以及设备绑定和电池遥测接口的开发。
-- **Interactive 3D product demos · 交互式 3D 产品展示**  
-  Built browser-based demos with rotatable 3D models and interactive product details.  
-  制作可在浏览器中旋转模型、查看产品细节的互动展台。
-- **ESP32 camera prototype · ESP32 相机原型**  
-  Prototyped camera firmware with a live browser preview over Wi-Fi.  
-  用 ESP32 搭建相机原型，在浏览器里通过 Wi-Fi 实时预览。
+I spent years at a smartwatch ODM, adapting software for customer-specific devices. My work covered the watch’s Android source code, the companion app, and the server side.
+
+我在智能手表 ODM 行业做了多年软件开发，参与按客户需求定制手表，工作覆盖手表端 Android 源码、手机配套 APP 和服务器端。
+
+- **Watch software · 手表端**  
+  Modified Android source code to adapt watch features and behavior to product requirements, and debugged the changes on the device.  
+  修改手表端 Android 源码，按产品需求调整系统功能和交互，并在设备上调试。
+- **Companion app · APP 端**  
+  Developed features in the companion app and worked through integration issues between the phone, the watch, and the backend.  
+  开发手机配套 APP 功能，处理手机、手表和后台之间的联调问题。
+- **Server-side software · 服务器端**  
+  Worked on backend services and APIs used by the watch and companion app, including integration with third-party services.  
+  开发和维护手表及配套 APP 使用的后台服务和接口，并接入第三方服务。
 
 ## Open-source contributions
 
@@ -44,8 +48,7 @@ Find public pull requests across GitHub by username, filter the results, and exp
 
 ## Tech stack · 技术栈
 
-- **Android** · Java, Android SDK, Gradle, Bluetooth LE
-- **Embedded** · C, ESP32, ESP-IDF
-- **Backend** · Java, Spring Boot, MyBatis, MySQL
-- **Web & 3D** · JavaScript, React, Vue, Three.js, Vite
-- **Windows & on-device inference** · Rust, Win32, ONNX Runtime
+- **Backend · 后端** · Java, Spring Boot, MyBatis, MySQL, Redis, REST APIs, Linux
+- **AI** · Rust, ONNX Runtime, llama.cpp, on-device OCR and machine translation, OpenAI Codex
+- **Mobile apps · APP** · Java, Android SDK, Gradle, Bluetooth LE, Google Play and App Store publishing
+- **APIs & integrations · 第三方集成** · SMS APIs（短信）, weather APIs（天气）, Google APIs, Microsoft APIs（含 Microsoft Translator）, Baidu APIs（百度）, Alibaba Cloud APIs（阿里云）, video calling（视频通话）
