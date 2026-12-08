@@ -48,7 +48,12 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
 
 ## Tech stack · 技术栈
 
-- **Backend · 后端** · Java, Go, Spring Boot, MyBatis, REST APIs
+- **Backend · 后端**
+  - **Languages · 语言** · Java, Go, C#
+  - **Frameworks & runtimes · 框架与运行时** · Spring Boot, Spring Security, .NET Framework, ASP.NET MVC, ASP.NET Web API
+  - **APIs & data access · 接口与数据访问** · REST APIs, MyBatis, NPoco, pgx
+  - **Messaging & real-time · 消息与实时通信** · Apache Kafka, RabbitMQ (legacy integration), MQTT, ASP.NET SignalR
+  - **Job scheduling · 任务调度** · Quartz Scheduler
 - **Databases & caching · 数据库与缓存** · MySQL, PostgreSQL, SQL Server, MongoDB, SQLite (Android), H2 (integration tests), Redis (caching)
 - **AI**
   - **Models & platforms · 模型与平台** · OpenAI, Anthropic Claude, Google Gemini, Hugging Face
