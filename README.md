@@ -56,7 +56,7 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
   - **Job scheduling · 任务调度** · Quartz Scheduler
 - **Databases & caching · 数据库与缓存** · MySQL, PostgreSQL, SQL Server, MongoDB, SQLite (Android), H2 (integration tests), Redis (caching)
 - **AI**
-  - **Models & platforms · 模型与平台** · OpenAI, Anthropic Claude, Google Gemini, Hugging Face
+  - **Models & platforms · 模型与平台** · OpenAI, Anthropic Claude, Google Gemini, Grok Bot, DeepSeek, Hugging Face
   - **Frameworks & inference · 框架与推理** · PyTorch, ONNX Runtime for OCR, llama.cpp for offline machine translation
   - **Application patterns · 应用方法** · Retrieval-augmented generation (RAG)
 - **DevOps · 部署与运维** · Linux (Ubuntu), Docker, Nginx, Cloudflare, GitHub Actions, GitHub Pages
