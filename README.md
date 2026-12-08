@@ -29,8 +29,8 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
 我在智能手表 ODM 行业做了多年软件开发，参与按客户需求定制手表，工作覆盖手表端 Android 源码、手机配套 APP 和服务器端。
 
 - **Watch software · 手表端**  
-  Modified Android source code to adapt watch features and behavior to product requirements, and debugged the changes on the device.  
-  修改手表端 Android 源码，按产品需求调整系统功能和交互，并在设备上调试。
+  I worked through the full Android firmware development cycle, from initial source changes and hardware integration to on-device debugging, successive iterations, and final firmware builds. I customized the Android framework and Settings and integrated sensors and touch panels.  
+  我从前期 Android 源码修改做起，全程跟进硬件适配、真机调试和多轮迭代，直至产出固件。工作包括修改 Android Framework 和 Settings，以及接入传感器和触控屏。
 - **Companion app · APP 端**  
   Developed features in the companion app and worked through integration issues between the phone, the watch, and the backend.  
   开发手机配套 APP 功能，处理手机、手表和后台之间的联调问题。
@@ -60,6 +60,9 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
   - **Frameworks & inference · 框架与推理** · PyTorch, ONNX Runtime for OCR, llama.cpp for offline machine translation
   - **Application patterns · 应用方法** · Retrieval-augmented generation (RAG)
 - **DevOps · 部署与运维** · Linux (Ubuntu), Docker, Nginx, Cloudflare, GitHub Actions, GitHub Pages
+- **Android platform & firmware · Android 源码与固件**
+  - **Platform customization · 系统定制** · Android Framework, Settings
+  - **Hardware integration · 驱动与硬件接入** · PAH8009 driver for heart rate and blood oxygen (SpO₂), touch panels (TP) from 仁奇 and 达明, 7a22h step counting and wrist-raise detection
 - **Android apps · 安卓 APP** · Java, Android SDK, Gradle, Bluetooth Low Energy (BLE)
 - **App publishing · 应用发布** · Google Play, App Store
 - **Windows desktop · Windows 桌面开发** · Rust, Win32 API
