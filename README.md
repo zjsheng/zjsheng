@@ -49,7 +49,7 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
 ## Tech stack · 技术栈
 
 - **Backend · 后端** · Java, Go, Spring Boot, MyBatis, REST APIs
-- **Databases & caching · 数据库与缓存** · MySQL, Redis (caching)
+- **Databases & caching · 数据库与缓存** · MySQL, PostgreSQL, SQL Server, MongoDB, SQLite (Android), H2 (integration tests), Redis (caching)
 - **AI**
   - **Models & platforms · 模型与平台** · OpenAI, Anthropic Claude, Google Gemini, Hugging Face
   - **Frameworks & inference · 框架与推理** · PyTorch, ONNX Runtime for OCR, llama.cpp for offline machine translation
