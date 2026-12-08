@@ -49,7 +49,10 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
 ## Tech stack · 技术栈
 
 - **Backend & servers · 后端与服务器** · Java, Spring Boot, MyBatis, MySQL, Redis, REST APIs, Linux (Ubuntu)
-- **AI & local inference · AI 与本地推理** · ONNX Runtime for OCR, llama.cpp for offline machine translation
+- **AI**
+  - **Models & platforms · 模型与平台** · OpenAI, Anthropic Claude, Google Gemini, Hugging Face
+  - **Frameworks & inference · 框架与推理** · PyTorch, ONNX Runtime for OCR, llama.cpp for offline machine translation
+  - **Application patterns · 应用方法** · Retrieval-augmented generation (RAG)
 - **Android apps · 安卓 APP** · Java, Android SDK, Gradle, Bluetooth Low Energy (BLE)
 - **App publishing · 应用发布** · Google Play, App Store
 - **Windows desktop · Windows 桌面开发** · Rust, Win32 API
