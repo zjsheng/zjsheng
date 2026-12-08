@@ -48,8 +48,12 @@ I spent years at a smartwatch ODM, adapting software for customer-specific devic
 
 ## Tech stack · 技术栈
 
-- **Backend · 后端** · Java, Spring Boot, MyBatis, MySQL, Redis, REST APIs, Linux
-- **AI** · ONNX Runtime, llama.cpp, on-device OCR and machine translation, OpenAI Codex
-- **Mobile apps · APP** · Java, Android SDK, Gradle, Bluetooth LE, Google Play and App Store publishing
-- **Desktop · 桌面开发** · Rust, Win32
-- **APIs & integrations · 第三方集成** · SMS APIs（短信）, weather APIs（天气）, Google APIs, Microsoft APIs（含 Microsoft Translator）, Baidu APIs（百度）, Alibaba Cloud APIs（阿里云）, video calling（视频通话）
+- **Backend & servers · 后端与服务器** · Java, Spring Boot, MyBatis, MySQL, Redis, REST APIs, Linux (Ubuntu)
+- **AI & local inference · AI 与本地推理** · ONNX Runtime for OCR, llama.cpp for offline machine translation
+- **Android apps · 安卓 APP** · Java, Android SDK, Gradle, Bluetooth Low Energy (BLE)
+- **App publishing · 应用发布** · Google Play, App Store
+- **Windows desktop · Windows 桌面开发** · Rust, Win32 API
+- **Embedded · 嵌入式** · C, ESP32, ESP-IDF
+- **Third-party integrations · 第三方集成**
+  - **Capabilities · 接入功能** · SMS APIs (短信), weather APIs (天气), video calling (视频通话)
+  - **Service APIs · 服务平台** · Google APIs, Microsoft APIs (including Microsoft Translator), Baidu APIs, Alibaba Cloud APIs
