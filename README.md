@@ -69,18 +69,6 @@ Worked on backend services and APIs used by the watch and companion app, includi
 
 ## Tech stack · 技术栈
 
-- **Backend · 后端**
-  - **Languages · 语言** · Java, Go, C#
-  - **Frameworks & runtimes · 框架与运行时** · Spring Boot, Spring Security, .NET Framework, ASP.NET MVC, ASP.NET Web API
-  - **APIs & data access · 接口与数据访问** · REST APIs, MyBatis, NPoco, pgx
-  - **Messaging & real-time · 消息与实时通信** · Apache Kafka, RabbitMQ (legacy integration), MQTT, ASP.NET SignalR
-  - **Job scheduling · 任务调度** · Quartz Scheduler
-- **Databases & caching · 数据库与缓存** · MySQL, PostgreSQL, SQL Server, MongoDB, SQLite (Android), H2 (integration tests), Redis (caching)
-- **AI**
-  - **Models & platforms · 模型与平台** · OpenAI, Anthropic Claude, Google Gemini, Grok Bot, DeepSeek, Hugging Face
-  - **Frameworks & inference · 框架与推理** · PyTorch, ONNX Runtime for OCR, llama.cpp for offline machine translation
-  - **Application patterns · 应用方法** · Retrieval-augmented generation (RAG)
-- **DevOps · 部署与运维** · Linux (Ubuntu), Docker, Nginx, Cloudflare, GitHub Actions, GitHub Pages
 - **Android platform & firmware · Android 源码与固件**
   - **Platform customization · 系统定制** · Android Framework, Settings, Launcher
   - **BSP & hardware variants · BSP 与多硬件适配** · UNISOC, U-Boot, Linux kernel device trees (DTS), storage configuration
@@ -90,8 +78,20 @@ Worked on backend services and APIs used by the watch and companion app, includi
   - **Sensors & camera · 传感器与摄像头** · PAH8009 driver for heart rate and blood oxygen (SpO₂), 7a22h step counting and wrist-raise detection, GC05A3 camera driver
   - **Cellular & eSIM · 蜂窝通信与 eSIM** · Android Modem NV troubleshooting and follow-up, Redtea Mobile and Thales eSIM integration
   - **Certification support · 认证协作** · T-Mobile carrier certification, GCF certification, Bluetooth qualification (BQB), NCC certification
+- **AI**
+  - **Models & platforms · 模型与平台** · OpenAI, Anthropic Claude, Google Gemini, Grok Bot, DeepSeek, Hugging Face
+  - **Frameworks & inference · 框架与推理** · PyTorch, ONNX Runtime for OCR, llama.cpp for offline machine translation
+  - **Application patterns · 应用方法** · Retrieval-augmented generation (RAG)
 - **Android apps · 安卓 APP** · Java, Android SDK, Gradle, Bluetooth Low Energy (BLE)
 - **App publishing · 应用发布** · Google Play, App Store
+- **Backend · 后端**
+  - **Languages · 语言** · Java, Go, C#
+  - **Frameworks & runtimes · 框架与运行时** · Spring Boot, Spring Security, .NET Framework, ASP.NET MVC, ASP.NET Web API
+  - **APIs & data access · 接口与数据访问** · REST APIs, MyBatis, NPoco, pgx
+  - **Messaging & real-time · 消息与实时通信** · Apache Kafka, RabbitMQ (legacy integration), MQTT, ASP.NET SignalR
+  - **Job scheduling · 任务调度** · Quartz Scheduler
+- **Databases & caching · 数据库与缓存** · MySQL, PostgreSQL, SQL Server, MongoDB, SQLite (Android), H2 (integration tests), Redis (caching)
+- **DevOps · 部署与运维** · Linux (Ubuntu), Docker, Nginx, Cloudflare, GitHub Actions, GitHub Pages
 - **Windows desktop · Windows 桌面开发** · Rust, Win32 API
 - **Embedded · 嵌入式** · C, ESP32, ESP-IDF
 - **Third-party integrations · 第三方集成**
