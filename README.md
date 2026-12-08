@@ -93,7 +93,7 @@ Worked on backend services and APIs used by the watch and companion app, includi
 - **Databases & caching · 数据库与缓存** · MySQL, PostgreSQL, SQL Server, MongoDB, SQLite (Android), H2 (integration tests), Redis (caching)
 - **DevOps · 部署与运维** · Linux (Ubuntu), Docker, Nginx, Cloudflare, GitHub Actions, GitHub Pages
 - **Windows desktop · Windows 桌面开发** · Rust, Win32 API
-- **Embedded · 嵌入式** · C, ESP32, ESP-IDF
+- **Embedded · 嵌入式** · C, ESP32, ESP-IDF, 小智 (xiaozhi-esp32)
 - **Third-party integrations · 第三方集成**
   - **Capabilities · 接入功能** · SMS APIs (短信), weather APIs (天气), video calling (视频通话)
   - **Service APIs · 服务平台** · Google APIs, Microsoft APIs (including Microsoft Translator), Baidu APIs, Alibaba Cloud APIs
