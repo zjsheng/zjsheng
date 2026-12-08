@@ -44,8 +44,8 @@ I worked across the full Android smartwatch firmware cycle, from source changes 
   Followed up on Android Modem NV issues and integrated eSIM services from Redtea Mobile and Thales.  
   跟进处理 Android Modem NV 问题，接入 Redtea Mobile 和 Thales 的 eSIM 服务。
 - **Certification support · 认证协作**  
-  Supported T-Mobile carrier certification, Bluetooth qualification (BQB), and NCC certification.  
-  参与 T-Mobile 运营商认证、蓝牙 BQB 认证和 NCC 认证相关工作。
+  Supported T-Mobile carrier certification, GCF certification, Bluetooth qualification (BQB), and NCC certification.  
+  参与 T-Mobile 运营商认证、GCF 认证、蓝牙 BQB 认证和 NCC 认证相关工作。
 
 ### Companion app · APP 端
 
@@ -89,7 +89,7 @@ Worked on backend services and APIs used by the watch and companion app, includi
   - **Display & touch · 显示与触控** · ST7789 and 9851 display drivers, touch panels (TP) from 仁奇 and 达明
   - **Sensors & camera · 传感器与摄像头** · PAH8009 driver for heart rate and blood oxygen (SpO₂), 7a22h step counting and wrist-raise detection, GC05A3 camera driver
   - **Cellular & eSIM · 蜂窝通信与 eSIM** · Android Modem NV troubleshooting and follow-up, Redtea Mobile and Thales eSIM integration
-  - **Certification support · 认证协作** · T-Mobile carrier certification, Bluetooth qualification (BQB), NCC certification
+  - **Certification support · 认证协作** · T-Mobile carrier certification, GCF certification, Bluetooth qualification (BQB), NCC certification
 - **Android apps · 安卓 APP** · Java, Android SDK, Gradle, Bluetooth Low Energy (BLE)
 - **App publishing · 应用发布** · Google Play, App Store
 - **Windows desktop · Windows 桌面开发** · Rust, Win32 API
